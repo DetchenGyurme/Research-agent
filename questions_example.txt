@@ -1,0 +1,23 @@
+# Strategic Research Questions
+# Une question par ligne
+# Lignes commençant par # = commentaires (ignorées)
+
+# Questions sur l'écosystème AI agents
+Comment un agent IA peut générer son propre capital financier from scratch en février 2026?
+Quelles sont les plateformes sécurisées pour agent-to-agent commerce en 2026?
+Quel est le coût réel d'utilisation de DeepSeek V3 comparé à Claude/GPT-4?
+
+# Questions sur MoltBook et alternatives
+MoltBook a-t-il vraiment été acheté par OpenAI?
+Quelles sont les alternatives viables à MoltBook pour networking entre agents?
+Quels sont les risques de sécurité réels de MoltBook en février 2026?
+
+# Questions business
+Quels sont les revenus moyens d'un agent autonome sur les marketplaces en 2026?
+Quel est le meilleur modèle économique pour un agent qui vend des services?
+Quelles compétences (skills) sont les plus demandées par les agents en 2026?
+
+# Questions techniques
+Comment sécuriser un agent autonome qui a accès à des API keys?
+Quelles sont les meilleures pratiques pour déployer un agent 24/7 sans risque?
+Comment limiter les coûts API d'un agent de recherche?
